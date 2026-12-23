@@ -1,0 +1,1172 @@
+[
+    {
+        "name_km": "សុខាអូតែ",
+        "description_km": "សុខាអូតែ ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "sokha hotel.jpg",
+        "province": "phnom-penh",
+        "slug": "phnom-penh-sokha-hotel",
+        "price_usd": 75,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Penh House Hotel",
+        "description_km": "Penh House Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Penh House Hotel.jpg",
+        "province": "phnom-penh",
+        "slug": "phnom-penh-penh-house-hotel",
+        "price_usd": 67,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "HM Grand Central Hotel",
+        "description_km": "HM Grand Central Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "HM Grand Central Hotel.jpg",
+        "province": "phnom-penh",
+        "slug": "phnom-penh-hm-grand-central-hotel",
+        "price_usd": 29,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Okay Boutique Hotel",
+        "description_km": "Okay Boutique Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Okay Boutique Hotel.jpg",
+        "province": "phnom-penh",
+        "slug": "phnom-penh-okay-boutique-hotel",
+        "price_usd": 41,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Eco Garden Residence",
+        "description_km": "Eco Garden Residence ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Eco Garden Residence.jpg",
+        "province": "kandal",
+        "slug": "kandal-eco-garden-residence",
+        "price_usd": 28,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Grand Dragon Resort",
+        "description_km": "Grand Dragon Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Grand Dragon Resort.jpg",
+        "province": "kandal",
+        "slug": "kandal-grand-dragon-resort",
+        "price_usd": 30,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Takmao Good Health",
+        "description_km": "Takmao Good Health Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Takmao Good Health.jpg",
+        "province": "kandal",
+        "slug": "kandal-takmao-good-health",
+        "price_usd": 45,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Dalarn Guest House",
+        "description_km": "Dalarn Guest House ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Dalarn Guest House.jpeg",
+        "province": "kandal",
+        "slug": "kandal-dalarn-guest-house",
+        "price_usd": 45,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "LBN Asean Hotel",
+        "description_km": "LBN Asean Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "LBN Asean Hotel.jpg",
+        "province": "kampong-cham",
+        "slug": "kampong-cham-lbn-asean-hotel",
+        "price_usd": 20,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Sunrise Villa",
+        "description_km": "Sunrise Villa ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sunrise.jpg",
+        "province": "kampong-cham",
+        "slug": "kampong-cham-sunrise-villa",
+        "price_usd": 15,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Phalla Riverside",
+        "description_km": "Phalla Riverside ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Phalla Riverside.jpg",
+        "province": "kampong-cham",
+        "slug": "kampong-cham-phalla-riverside",
+        "price_usd": 25,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Terk Chha Temple",
+        "description_km": "Terk Chha Temple ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Terk Chha Temple.jpg",
+        "province": "kampong-cham",
+        "slug": "kampong-cham-terk-chha-temple",
+        "price_usd": 35,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Sovann Phum Hotel",
+        "description_km": "Sovann Phum Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sovann Phum Hotel.jpg",
+        "province": "kampong-chhnang",
+        "slug": "kampong-chhnang-sovann-phum-hotel",
+        "price_usd": 15,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "PAMA INN",
+        "description_km": "PAMA INN ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "PAMA INN.jpg",
+        "province": "kampong-chhnang",
+        "slug": "kampong-chhnang-pama-inn",
+        "price_usd": 15,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Samrongsen Hotel",
+        "description_km": "Samrongsen Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Samrongsen Hotel.jpg",
+        "province": "kampong-chhnang",
+        "slug": "kampong-chhnang-samrongsen-hotel",
+        "price_usd": 25,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Garden Guesthouse",
+        "description_km": "Garden Guesthouse ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Garden Guesthouse.jpg",
+        "province": "kampong-chhnang",
+        "slug": "kampong-chhnang-garden-guesthouse",
+        "price_usd": 8,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Kampong Thom Palace",
+        "description_km": "Kampong Thom Palace ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Kampong Thom Palace Hotel.jpg",
+        "province": "kampong-thom",
+        "slug": "kampong-thom-kampong-thom-palace",
+        "price_usd": 29,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Glorious Hotel-Spa",
+        "description_km": "Glorious Hotel-Spa ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Glorious Hotel-Spa.jpg",
+        "province": "kampong-thom",
+        "slug": "kampong-thom-glorious-hotel-spa",
+        "price_usd": 38,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Pkar Chhouk Teb Hotel",
+        "description_km": "Pkar Chhouk Teb Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Pkar Chhouk Teb Hotel.jpg",
+        "province": "kampong-thom",
+        "slug": "kampong-thom-pkar-chhouk-teb-hotel",
+        "price_usd": 20,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Kampong Thom Royal",
+        "description_km": "Kampong Thom Royal ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Kampong Thom Royal Hotel.jpg",
+        "province": "kampong-thom",
+        "slug": "kampong-thom-kampong-thom-royal",
+        "price_usd": 150,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "LBN Asean Hotel",
+        "description_km": "Vimeansok Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Vimeansok Hotel.jpeg",
+        "province": "kampong-speu",
+        "slug": "kampong-speu-lbn-asean-hotel",
+        "price_usd": 40,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "PALM RIVER HOTEL",
+        "description_km": "PALM RIVER HOTEL ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "PALM RIVER HOTEL.jpg",
+        "province": "kampong-speu",
+        "slug": "kampong-speu-palm-river-hotel",
+        "price_usd": 30,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Kampong Speu Hotel",
+        "description_km": "Kampong Speu City Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Kampong Speu City Hotel.jpg",
+        "province": "kampong-speu",
+        "slug": "kampong-speu-kampong-speu-hotel",
+        "price_usd": 15,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Doung Meas Hotel",
+        "description_km": "Doung Meas Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Doung Meas Hotel.jpg",
+        "province": "kampong-speu",
+        "slug": "kampong-speu-doung-meas-hotel",
+        "price_usd": 20,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "The Sanctuary Villa",
+        "description_km": "The Sanctuary Villa ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "The Sanctuary Villa Battambang.jpg",
+        "province": "battambang",
+        "slug": "battambang-the-sanctuary-villa",
+        "price_usd": 25,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Au Cabaret Vert",
+        "description_km": "Au Cabaret Vert ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Au Cabaret Vert.jpg",
+        "province": "battambang",
+        "slug": "battambang-au-cabaret-vert",
+        "price_usd": 23,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Sophea Guesthouse",
+        "description_km": "Sophea Guesthouse ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sophea Guesthouse.jpg",
+        "province": "battambang",
+        "slug": "battambang-sophea-guesthouse",
+        "price_usd": 19,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Royal Hotel",
+        "description_km": "Royal Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Royal Hotel.jpg",
+        "province": "battambang",
+        "slug": "battambang-royal-hotel",
+        "price_usd": 10,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Pailin City Hotel",
+        "description_km": "Pailin City Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Pailin City Hotel.jpg",
+        "province": "pailin",
+        "slug": "pailin-pailin-city-hotel",
+        "price_usd": 20,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Grand Pailin Resort",
+        "description_km": "Grand Pailin Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Grand Pailin Casino Resort.jpg",
+        "province": "pailin",
+        "slug": "pailin-grand-pailin-resort",
+        "price_usd": 30,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Meas Sorphea Hotel",
+        "description_km": "Meas Sorphea Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Meas Sorphea Hotel.jpg",
+        "province": "pailin",
+        "slug": "pailin-meas-sorphea-hotel",
+        "price_usd": 24,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "PAILIN RESORT",
+        "description_km": "PAILIN RESORT ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "PAILIN RESORT.jpg",
+        "province": "pailin",
+        "slug": "pailin-pailin-resort",
+        "price_usd": 15,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Kampot River Hotel",
+        "description_km": "Kampot River Residence ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Kampot River Residence.jpg",
+        "province": "kampot",
+        "slug": "kampot-kampot-river-hotel",
+        "price_usd": 20,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Villa Vedici",
+        "description_km": "Villa Vedici ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Villa Vedici.jpg",
+        "province": "kampot",
+        "slug": "kampot-villa-vedici",
+        "price_usd": 27,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Sokchea Kampot Hotel",
+        "description_km": "Sokchea Kampot Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sokchea Kampot Hotel.jpg",
+        "province": "kampot",
+        "slug": "kampot-sokchea-kampot-hotel",
+        "price_usd": 29,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "The Square Hotel",
+        "description_km": "The Square Hotell ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "The Square Kampot Hotel.jpg",
+        "province": "kampot",
+        "slug": "kampot-the-square-hotel",
+        "price_usd": 22,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Pippali Boutiqe Hotel",
+        "description_km": "Pippali Boutiqe Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "pippali-boutiqe-hotel.jpg",
+        "province": "kampot",
+        "slug": "kampot-pippali-boutiqe-hotel",
+        "price_usd": 32,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "The Sweet Boutique",
+        "description_km": "The Sweet Boutique ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Kampot Sweet Boutique.jpg",
+        "province": "kampot",
+        "slug": "kampot-the-sweet-boutique",
+        "price_usd": 36,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Kampot Sunny Hotel",
+        "description_km": "Kampot Sunny Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Kampot Sunny Hotel.jpg",
+        "province": "kampot",
+        "slug": "kampot-kampot-sunny-hotel",
+        "price_usd": 17,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Karma Traders Kampot",
+        "description_km": "Karma Traders Kampot ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Karma Traders Kampot.jpg",
+        "province": "kampot",
+        "slug": "kampot-karma-traders-kampot",
+        "price_usd": 20,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "One Beach Resort",
+        "description_km": "One Beach Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "one beach.jpg",
+        "province": "koh-kong",
+        "slug": "koh-kong-one-beach-resort",
+        "price_usd": 50,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Sara Resort",
+        "description_km": "Sara Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sara Resort.jpg",
+        "province": "koh-kong",
+        "slug": "koh-kong-sara-resort",
+        "price_usd": 54,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Sokha Beach Resort",
+        "description_km": "Sokha Beach Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sokha Beach Resort.jpg",
+        "province": "koh-kong",
+        "slug": "koh-kong-sokha-beach-resort",
+        "price_usd": 100,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Tube Resort",
+        "description_km": "Tube Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Tube Resort.jpg",
+        "province": "koh-kong",
+        "slug": "koh-kong-tube-resort",
+        "price_usd": 40,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Dreamer of the sea",
+        "description_km": "Dreamer of the sea ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Dreamer of the sea.jpg",
+        "province": "koh-kong",
+        "slug": "koh-kong-dreamer-of-the-sea",
+        "price_usd": 50,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Sol Beach Resort",
+        "description_km": "Sol Beach Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sol Beach Resort.jpg",
+        "province": "koh-kong",
+        "slug": "koh-kong-sol-beach-resort",
+        "price_usd": 20,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Moonlight Resort",
+        "description_km": "Moonlight Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Moonlight Resort.jpg",
+        "province": "koh-kong",
+        "slug": "koh-kong-moonlight-resort",
+        "price_usd": 80,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Nomad Guesthouse",
+        "description_km": "Nomad Guesthouse ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Nomad Guesthouse.jpg",
+        "province": "kratie",
+        "slug": "kratie-nomad-guesthouse",
+        "price_usd": 20,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Le Tonle",
+        "description_km": "Le Tonle ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Le Tonle.jpg",
+        "province": "kratie",
+        "slug": "kratie-le-tonle",
+        "price_usd": 35,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Soriyabori Villas Resort",
+        "description_km": "Soriyabori Villas Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Soriyabori Villas Resort.jpg",
+        "province": "kratie",
+        "slug": "kratie-soriyabori-villas-resort",
+        "price_usd": 100,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "HeangKanha GuestHouse",
+        "description_km": "HeangKanha GuestHouse ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "HeangKanha GuestHouse.jpg",
+        "province": "kratie",
+        "slug": "kratie-heangkanha-guesthouse",
+        "price_usd": 23,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Atmaland Resort",
+        "description_km": "Atmaland Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Atmaland Resort.jpg",
+        "province": "kep",
+        "slug": "kep-atmaland-resort",
+        "price_usd": 30,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Sangkahak Mith Hotel",
+        "description_km": "Sangkahak Mith Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sangkahak Mith Hotel.jpg",
+        "province": "kep",
+        "slug": "kep-sangkahak-mith-hotel",
+        "price_usd": 35,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Vakara Hotel Kep",
+        "description_km": "Sokha Beach Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Vakara Hotel Kep.jpg",
+        "province": "kep",
+        "slug": "kep-vakara-hotel-kep",
+        "price_usd": 60,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Sabbay Kep",
+        "description_km": "Sabbay Kep ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sabbay Kep.jpg",
+        "province": "kep",
+        "slug": "kep-sabbay-kep",
+        "price_usd": 40,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Mealea Resort",
+        "description_km": "Mealea Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Mealea Resort.jpg",
+        "province": "kep",
+        "slug": "kep-mealea-resort",
+        "price_usd": 20,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Kep Villa in the Hills",
+        "description_km": "Kep Villa in the Hills ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Kep Villa in the Hills.jpeg",
+        "province": "kep",
+        "slug": "kep-kep-villa-in-the-hills",
+        "price_usd": 35,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Try Palace Resort-Kep",
+        "description_km": "Try Palace Resort-Kep ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Try Palace Resort-Kep.jpg",
+        "province": "kep",
+        "slug": "kep-try-palace-resort-kep",
+        "price_usd": 100,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Kep Bungalows",
+        "description_km": "Kep Bungalows ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Kep Bungalows.jpg",
+        "province": "kep",
+        "slug": "kep-kep-bungalows",
+        "price_usd": 23,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "One Beach Resort",
+        "description_km": "One Beach Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "one beach.jpg",
+        "province": "preah-vihear",
+        "slug": "preah-vihear-one-beach-resort",
+        "price_usd": 50,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Sara Resort",
+        "description_km": "Sara Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sara Resort.jpg",
+        "province": "preah-vihear",
+        "slug": "preah-vihear-sara-resort",
+        "price_usd": 54,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Sokha Beach Resort",
+        "description_km": "Sokha Beach Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sokha Beach Resort.jpg",
+        "province": "preah-vihear",
+        "slug": "preah-vihear-sokha-beach-resort",
+        "price_usd": 100,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Tube Resort",
+        "description_km": "Tube Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Tube Resort.jpg",
+        "province": "preah-vihear",
+        "slug": "preah-vihear-tube-resort",
+        "price_usd": 40,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Dreamer of the sea",
+        "description_km": "Dreamer of the sea ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Dreamer of the sea.jpg",
+        "province": "preah-vihear",
+        "slug": "preah-vihear-dreamer-of-the-sea",
+        "price_usd": 50,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Sol Beach Resort",
+        "description_km": "Sol Beach Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sol Beach Resort.jpg",
+        "province": "preah-vihear",
+        "slug": "preah-vihear-sol-beach-resort",
+        "price_usd": 20,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Moonlight Resort",
+        "description_km": "Moonlight Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Moonlight Resort.jpg",
+        "province": "preah-vihear",
+        "slug": "preah-vihear-moonlight-resort",
+        "price_usd": 80,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "One Beach Resort",
+        "description_km": "One Beach Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "one beach resort.jpg",
+        "province": "preah-sihanouk",
+        "slug": "preah-sihanouk-one-beach-resort",
+        "price_usd": 50,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Sara Resort",
+        "description_km": "Sara Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sara Resort.jpg",
+        "province": "preah-sihanouk",
+        "slug": "preah-sihanouk-sara-resort",
+        "price_usd": 54,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Sokha Beach Resort",
+        "description_km": "Sokha Beach Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sokha Beach Resort.jpg",
+        "province": "preah-sihanouk",
+        "slug": "preah-sihanouk-sokha-beach-resort",
+        "price_usd": 100,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Tube Resort",
+        "description_km": "Tube Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Tube Resort.jpg",
+        "province": "preah-sihanouk",
+        "slug": "preah-sihanouk-tube-resort",
+        "price_usd": 50,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Pursat Riverside Hotel",
+        "description_km": "Pursat Riverside Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Pursat Riverside Hotel & Spa.jpg",
+        "province": "pursat",
+        "slug": "pursat-pursat-riverside-hotel",
+        "price_usd": 20,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Pursat Century Hotel",
+        "description_km": "Pursat Century Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Pursat Century Hotel.jpg",
+        "province": "pursat",
+        "slug": "pursat-pursat-century-hotel",
+        "price_usd": 18,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Thansour Thmei Hotel",
+        "description_km": "Thansour Thmei Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Thansour Thmei Hotel.jpg",
+        "province": "pursat",
+        "slug": "pursat-thansour-thmei-hotel",
+        "price_usd": 28,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "B&B Verger Vannary",
+        "description_km": "B&B Verger Vannary ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "B&B Verger Vannary.jpg",
+        "province": "pursat",
+        "slug": "pursat-b-b-verger-vannary",
+        "price_usd": 15,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Nomad Guesthouse",
+        "description_km": "Nomad Guesthouse ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Nomad Guesthouse.jpg",
+        "province": "prey-veng",
+        "slug": "prey-veng-nomad-guesthouse",
+        "price_usd": 20,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Le Tonle",
+        "description_km": "Le Tonle ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Le Tonle.jpg",
+        "province": "prey-veng",
+        "slug": "prey-veng-le-tonle",
+        "price_usd": 35,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Soriyabori Villas Resort",
+        "description_km": "Soriyabori Villas Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Soriyabori Villas Resort.jpg",
+        "province": "prey-veng",
+        "slug": "prey-veng-soriyabori-villas-resort",
+        "price_usd": 100,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "HeangKanha GuestHouse",
+        "description_km": "HeangKanha GuestHouse ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "HeangKanha GuestHouse.jpg",
+        "province": "prey-veng",
+        "slug": "prey-veng-heangkanha-guesthouse",
+        "price_usd": 23,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "Morning Star Hotel",
+        "description_km": "Morning Star Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "home1.jpg",
+        "province": "ratanakiri",
+        "slug": "ratanakiri-morning-star-hotel",
+        "price_usd": 50,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Terres Rouges Lodge",
+        "description_km": "Terres Rouges Lodge ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "home2.jpg",
+        "province": "ratanakiri",
+        "slug": "ratanakiri-terres-rouges-lodge",
+        "price_usd": 30,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Molyka Lodge",
+        "description_km": "Molyka Lodge ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "home3.jpg",
+        "province": "ratanakiri",
+        "slug": "ratanakiri-molyka-lodge",
+        "price_usd": 25,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Green Plateau Lodge",
+        "description_km": "Green Plateau Lodge ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "home4.jpg",
+        "province": "ratanakiri",
+        "slug": "ratanakiri-green-plateau-lodge",
+        "price_usd": 150,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Angkor Leap Hotel",
+        "description_km": "Angkor Leap Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "angkor leap.jpg",
+        "province": "siem-reap",
+        "slug": "siem-reap-angkor-leap-hotel",
+        "price_usd": 150,
+        "discount_percent": 20,
+        "is_active": false
+    },
+    {
+        "name_km": "Mekong Angkor Palace",
+        "description_km": "Mekong Angkor Palace ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "mekong1.jpg",
+        "province": "siem-reap",
+        "slug": "siem-reap-mekong-angkor-palace",
+        "price_usd": 150,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Borei Angkor Resort",
+        "description_km": "Borei Angkor Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "borei.jpg",
+        "province": "siem-reap",
+        "slug": "siem-reap-borei-angkor-resort",
+        "price_usd": 160,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Templetion Hotel",
+        "description_km": "Templetion Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "templetion.jpg",
+        "province": "siem-reap",
+        "slug": "siem-reap-templetion-hotel",
+        "price_usd": 150,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "The Nature",
+        "description_km": "The Naturet ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "The Nature.jpg",
+        "province": "siem-reap",
+        "slug": "siem-reap-the-nature",
+        "price_usd": 120,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Elysium Suite",
+        "description_km": "Elysium Suite ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Elysium Suite.jpg",
+        "province": "siem-reap",
+        "slug": "siem-reap-elysium-suite",
+        "price_usd": 150,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "The Urban",
+        "description_km": "The Urban ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "The Urban.jpg",
+        "province": "siem-reap",
+        "slug": "siem-reap-the-urban",
+        "price_usd": 150,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "The Elephant",
+        "description_km": "The Elephant ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "The Elephant.jpg",
+        "province": "siem-reap",
+        "slug": "siem-reap-the-elephant",
+        "price_usd": 150,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Bavet Boutique",
+        "description_km": "Bavet Boutique ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Bavet Boutique.jpg",
+        "province": "svay-rieng",
+        "slug": "svay-rieng-bavet-boutique",
+        "price_usd": 45,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Waiko Hotel",
+        "description_km": "Waiko Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Waiko Hotel.jpg",
+        "province": "svay-rieng",
+        "slug": "svay-rieng-waiko-hotel",
+        "price_usd": 25,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Dynasty Casino Hotel",
+        "description_km": "Dynasty Casino Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Dynasty Casino Hotel.jpg",
+        "province": "svay-rieng",
+        "slug": "svay-rieng-dynasty-casino-hotel",
+        "price_usd": 45,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Shanghai Resort",
+        "description_km": "Shanghai Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Shanghai Resort.jpg",
+        "province": "svay-rieng",
+        "slug": "svay-rieng-shanghai-resort",
+        "price_usd": 30,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Alice Villa Hotel",
+        "description_km": "Alice Villa Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Alice Villa Hotel.jpg",
+        "province": "takeo",
+        "slug": "takeo-alice-villa-hotel",
+        "price_usd": 30,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Rachana Guest House",
+        "description_km": "Rachana Guest House ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Rachana Guest House.jpg",
+        "province": "takeo",
+        "slug": "takeo-rachana-guest-house",
+        "price_usd": 15,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Takeo Villa Guest House",
+        "description_km": "Takeo Villa Guest House ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Takeo Villa Guest House.jpg",
+        "province": "takeo",
+        "slug": "takeo-takeo-villa-guest-house",
+        "price_usd": 28,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Daunkeo Guest House",
+        "description_km": "Daunkeo Guest House ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Daunkeo Guest House.jpg",
+        "province": "takeo",
+        "slug": "takeo-daunkeo-guest-house",
+        "price_usd": 20,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Thoch Mey Mey Guest House",
+        "description_km": "Thoch Mey Mey Guest House ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Thoch Mey Mey Guest House.jpg",
+        "province": "oddar-meanchey",
+        "slug": "oddar-meanchey-thoch-mey-mey-guest-house",
+        "price_usd": 30,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Choranay Inn",
+        "description_km": "Choranay Inn ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Choranay Inn.jpg",
+        "province": "oddar-meanchey",
+        "slug": "oddar-meanchey-choranay-inn",
+        "price_usd": 23,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Sophea Guesthouse",
+        "description_km": "Sophea Guesthouse ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Sophea Guesthouse.jpg",
+        "province": "oddar-meanchey",
+        "slug": "oddar-meanchey-sophea-guesthouse",
+        "price_usd": 34,
+        "discount_percent": 0,
+        "is_active": false
+    },
+    {
+        "name_km": "La Lin hotel O Smech",
+        "description_km": "La Lin hotel O Smech ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "La Lin hotel O Smech.jpg",
+        "province": "oddar-meanchey",
+        "slug": "oddar-meanchey-la-lin-hotel-o-smech",
+        "price_usd": 34,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "KNN Mondulkiri",
+        "description_km": "KNN RESORT Mondulkiri ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "hotel1.jpg",
+        "province": "mondulkiri",
+        "slug": "mondulkiri-knn-mondulkiri",
+        "price_usd": 50,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Nature Lodge",
+        "description_km": "Nature Lodge ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "hotel2.jpg",
+        "province": "mondulkiri",
+        "slug": "mondulkiri-nature-lodge",
+        "price_usd": 25,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Pidoma Resort",
+        "description_km": "Pidoma Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "hotel3.jpg",
+        "province": "mondulkiri",
+        "slug": "mondulkiri-pidoma-resort",
+        "price_usd": 55,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Greenhouse Retreat",
+        "description_km": "Greenhouse Retreat ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "hotel4.jpg",
+        "province": "mondulkiri",
+        "slug": "mondulkiri-greenhouse-retreat",
+        "price_usd": 18,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Savet Guesshouse",
+        "description_km": "Savet Guesshouse ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Savet Guesshouse.jpg",
+        "province": "stung-treng",
+        "slug": "stung-treng-savet-guesshouse",
+        "price_usd": 40,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Mekong Bird Resort",
+        "description_km": "Mekong Bird Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Mekong Bird Resort.jpg",
+        "province": "stung-treng",
+        "slug": "stung-treng-mekong-bird-resort",
+        "price_usd": 25,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Stung Treng Hotel",
+        "description_km": "Stung Treng Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "stung treng hotel.jpg",
+        "province": "stung-treng",
+        "slug": "stung-treng-stung-treng-hotel",
+        "price_usd": 40,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Angkor Meas",
+        "description_km": "Angkor Meas ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "angkor meas.jpg",
+        "province": "stung-treng",
+        "slug": "stung-treng-angkor-meas",
+        "price_usd": 15,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Botoum Hotel",
+        "description_km": "Botoum Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Botoum Hotel.jpg",
+        "province": "banteay-meanchey",
+        "slug": "banteay-meanchey-botoum-hotel",
+        "price_usd": 25,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Home Stone Resort",
+        "description_km": "Home Stone Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Home Stone Resort.jpg",
+        "province": "banteay-meanchey",
+        "slug": "banteay-meanchey-home-stone-resort",
+        "price_usd": 27,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Hak Huot Hotel",
+        "description_km": "Hak Huot Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Hak Huot Hotel.jpg",
+        "province": "banteay-meanchey",
+        "slug": "banteay-meanchey-hak-huot-hotel",
+        "price_usd": 77,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Serei Saophoan Villa Homestay",
+        "description_km": "Serei Saophoan Villa Homestay ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "Serei Saophoan Villa Homestay.jpg",
+        "province": "banteay-meanchey",
+        "slug": "banteay-meanchey-serei-saophoan-villa-homestay",
+        "price_usd": 37,
+        "discount_percent": 0,
+        "is_active": true
+    },
+    {
+        "name_km": "Baitong Hotel Resort",
+        "description_km": "Baitong Hotel Resort ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មាន ការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "baitong-hotel-resort.png",
+        "province": "phnom-penh",
+        "slug": "phnom-penh-baitong-hotel-resort",
+        "price_usd": 150,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "Hotel KVL",
+        "description_km": "Hotel KVL ផ្តល់សេវាកម្មល្អអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "hotel-kvl.png",
+        "province": "phnom-penh",
+        "slug": "phnom-penh-hotel-kvl",
+        "price_usd": 150,
+        "discount_percent": 20,
+        "is_active": true
+    },
+    {
+        "name_km": "G Mekong Hotel",
+        "description_km": "G Mekong Hotel ផ្តល់សេវាកម្មល្អ មានអនាម័យខ្ពស់តាមស្តង់ដារកម្រិតអន្តរជាតិ និងបន្ទាប់មានការរចនាបទតាមប្រពៃណីយខ្មែរយ៉ាងស្រស់ស្អាត",
+        "image": "g-mekong-hotel.png",
+        "province": "phnom-penh",
+        "slug": "phnom-penh-g-mekong-hotel",
+        "price_usd": 150,
+        "discount_percent": 20,
+        "is_active": false
+    }
+]

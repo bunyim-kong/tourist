@@ -1,0 +1,4 @@
+legacy/
+.env
+.env.*
+!.env.example

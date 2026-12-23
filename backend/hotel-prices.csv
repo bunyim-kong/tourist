@@ -1,0 +1,118 @@
+Province,Hotel,Base USD,Discount percent,Nightly USD,Active,Review
+phnom-penh,សុខាអូតែ,75,20,60.00,True,
+phnom-penh,Penh House Hotel,67,20,53.60,True,
+phnom-penh,HM Grand Central Hotel,29,20,23.20,True,
+phnom-penh,Okay Boutique Hotel,41,20,32.80,True,
+kandal,Eco Garden Residence,28,0,28.00,True,
+kandal,Grand Dragon Resort,30,0,30.00,True,
+kandal,Takmao Good Health,45,0,45.00,True,
+kandal,Dalarn Guest House,45,0,45.00,True,
+kampong-cham,LBN Asean Hotel,20,0,20.00,True,
+kampong-cham,Sunrise Villa,15,0,15.00,True,
+kampong-cham,Phalla Riverside,25,0,25.00,True,
+kampong-cham,Terk Chha Temple,35,0,35.00,False,Verify lodging
+kampong-chhnang,Sovann Phum Hotel,15,0,15.00,True,
+kampong-chhnang,PAMA INN,15,0,15.00,True,
+kampong-chhnang,Samrongsen Hotel,25,0,25.00,True,
+kampong-chhnang,Garden Guesthouse,8,0,8.00,True,
+kampong-thom,Kampong Thom Palace,29,0,29.00,True,
+kampong-thom,Glorious Hotel-Spa,38,0,38.00,True,
+kampong-thom,Pkar Chhouk Teb Hotel,20,0,20.00,True,
+kampong-thom,Kampong Thom Royal,150,0,150.00,True,
+kampong-speu,LBN Asean Hotel,40,0,40.00,False,Photo labelled Vimeansok
+kampong-speu,PALM RIVER HOTEL,30,0,30.00,True,
+kampong-speu,Kampong Speu Hotel,15,0,15.00,True,
+kampong-speu,Doung Meas Hotel,20,0,20.00,True,
+battambang,The Sanctuary Villa,25,0,25.00,True,
+battambang,Au Cabaret Vert,23,0,23.00,True,
+battambang,Sophea Guesthouse,19,0,19.00,True,
+battambang,Royal Hotel,10,0,10.00,True,
+pailin,Pailin City Hotel,20,0,20.00,True,
+pailin,Grand Pailin Resort,30,0,30.00,True,
+pailin,Meas Sorphea Hotel,24,0,24.00,True,
+pailin,PAILIN RESORT,15,0,15.00,True,
+kampot,Kampot River Hotel,20,20,16.00,True,
+kampot,Villa Vedici,27,20,21.60,True,
+kampot,Sokchea Kampot Hotel,29,20,23.20,True,
+kampot,The Square Hotel,22,20,17.60,True,
+kampot,Pippali Boutiqe Hotel,32,20,25.60,True,
+kampot,The Sweet Boutique,36,20,28.80,True,
+kampot,Kampot Sunny Hotel,17,20,13.60,True,
+kampot,Karma Traders Kampot,20,20,16.00,True,
+koh-kong,One Beach Resort,50,0,50.00,False,Verify province and duplicate / second card USD 65
+koh-kong,Sara Resort,54,0,54.00,False,Verify province and duplicate
+koh-kong,Sokha Beach Resort,100,0,100.00,False,Verify province and duplicate
+koh-kong,Tube Resort,40,0,40.00,False,Verify province and duplicate
+koh-kong,Dreamer of the sea,50,0,50.00,False,Verify province and duplicate
+koh-kong,Sol Beach Resort,20,0,20.00,False,Verify province and duplicate
+koh-kong,Moonlight Resort,80,0,80.00,False,Verify province and duplicate
+kratie,Nomad Guesthouse,20,0,20.00,True,
+kratie,Le Tonle,35,0,35.00,True,
+kratie,Soriyabori Villas Resort,100,0,100.00,True,
+kratie,HeangKanha GuestHouse,23,0,23.00,True,
+kep,Atmaland Resort,30,20,24.00,True,
+kep,Sangkahak Mith Hotel,35,20,28.00,True,
+kep,Vakara Hotel Kep,60,20,48.00,True,
+kep,Sabbay Kep,40,20,32.00,True,
+kep,Mealea Resort,20,20,16.00,True,
+kep,Kep Villa in the Hills,35,20,28.00,True,
+kep,Try Palace Resort-Kep,100,20,80.00,True,
+kep,Kep Bungalows,23,20,18.40,True,
+preah-vihear,One Beach Resort,50,0,50.00,False,Verify province and duplicate / second card USD 65
+preah-vihear,Sara Resort,54,0,54.00,False,Verify province and duplicate
+preah-vihear,Sokha Beach Resort,100,0,100.00,False,Verify province and duplicate
+preah-vihear,Tube Resort,40,0,40.00,False,Verify province and duplicate
+preah-vihear,Dreamer of the sea,50,0,50.00,False,Verify province and duplicate
+preah-vihear,Sol Beach Resort,20,0,20.00,False,Verify province and duplicate
+preah-vihear,Moonlight Resort,80,0,80.00,False,Verify province and duplicate
+preah-sihanouk,One Beach Resort,50,20,40.00,True,
+preah-sihanouk,Sara Resort,54,20,43.20,True,
+preah-sihanouk,Sokha Beach Resort,100,20,80.00,True,
+preah-sihanouk,Tube Resort,50,20,40.00,True,Other pages USD 40
+pursat,Pursat Riverside Hotel,20,0,20.00,True,
+pursat,Pursat Century Hotel,18,0,18.00,True,
+pursat,Thansour Thmei Hotel,28,0,28.00,True,
+pursat,B&B Verger Vannary,15,0,15.00,True,
+prey-veng,Nomad Guesthouse,20,0,20.00,False,Verify province and duplicate
+prey-veng,Le Tonle,35,0,35.00,False,Verify province and duplicate
+prey-veng,Soriyabori Villas Resort,100,0,100.00,False,Verify province and duplicate
+prey-veng,HeangKanha GuestHouse,23,0,23.00,False,Verify province and duplicate
+ratanakiri,Morning Star Hotel,50,20,40.00,True,
+ratanakiri,Terres Rouges Lodge,30,20,24.00,True,
+ratanakiri,Molyka Lodge,25,20,20.00,True,
+ratanakiri,Green Plateau Lodge,150,20,120.00,True,
+siem-reap,Angkor Leap Hotel,150,20,120.00,False,Detail page USD 29
+siem-reap,Mekong Angkor Palace,150,20,120.00,True,
+siem-reap,Borei Angkor Resort,160,20,128.00,True,
+siem-reap,Templetion Hotel,150,20,120.00,True,
+siem-reap,The Nature,120,20,96.00,True,
+siem-reap,Elysium Suite,150,20,120.00,True,
+siem-reap,The Urban,150,20,120.00,True,
+siem-reap,The Elephant,150,20,120.00,True,
+svay-rieng,Bavet Boutique,45,0,45.00,True,
+svay-rieng,Waiko Hotel,25,0,25.00,True,
+svay-rieng,Dynasty Casino Hotel,45,0,45.00,True,
+svay-rieng,Shanghai Resort,30,0,30.00,True,
+takeo,Alice Villa Hotel,30,0,30.00,True,
+takeo,Rachana Guest House,15,0,15.00,True,
+takeo,Takeo Villa Guest House,28,0,28.00,True,
+takeo,Daunkeo Guest House,20,0,20.00,True,
+oddar-meanchey,Thoch Mey Mey Guest House,30,0,30.00,True,
+oddar-meanchey,Choranay Inn,23,0,23.00,True,
+oddar-meanchey,Sophea Guesthouse,34,0,34.00,False,Verify province and duplicate
+oddar-meanchey,La Lin hotel O Smech,34,0,34.00,True,
+mondulkiri,KNN Mondulkiri,50,20,40.00,True,
+mondulkiri,Nature Lodge,25,20,20.00,True,
+mondulkiri,Pidoma Resort,55,20,44.00,True,
+mondulkiri,Greenhouse Retreat,18,20,14.40,True,
+stung-treng,Savet Guesshouse,40,0,40.00,True,
+stung-treng,Mekong Bird Resort,25,0,25.00,True,
+stung-treng,Stung Treng Hotel,40,0,40.00,True,
+stung-treng,Angkor Meas,15,0,15.00,True,
+banteay-meanchey,Botoum Hotel,25,0,25.00,True,
+banteay-meanchey,Home Stone Resort,27,0,27.00,True,
+banteay-meanchey,Hak Huot Hotel,77,0,77.00,True,
+banteay-meanchey,Serei Saophoan Villa Homestay,37,0,37.00,True,
+phnom-penh,Baitong Hotel Resort,150,20,120.00,True,
+phnom-penh,Hotel KVL,150,20,120.00,True,
+phnom-penh,G Mekong Hotel,150,20,120.00,False,Detail page USD 45
