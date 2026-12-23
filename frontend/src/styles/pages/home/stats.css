@@ -1,0 +1,41 @@
+.home .rating {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  background-color: rgb(230, 228, 228);
+}
+
+.home .rating-contents {
+  height: auto;
+  overflow: hidden;
+  margin-top: 90px;
+  margin-bottom: 40px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.home .rating-items {
+  width: 25%;
+  height: auto;
+  overflow: hidden;
+  background-color: white;
+  border-radius: 10px;
+  border-bottom: 10px solid #61c32c;
+}
+
+.home .rating-items .icon-svg {
+  font-size: 50px;
+  margin-top: 40px;
+}
+
+.home .rating-items p {
+  font-size: var(--size-section);
+  margin-top: 30px;
+}
+
+.home .rating-items span {
+  font-size: var(--size-card);
+}

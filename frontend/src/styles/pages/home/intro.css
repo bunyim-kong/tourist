@@ -1,0 +1,47 @@
+.home .content-intro {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  position: relative;
+  margin: 0;
+}
+
+.home .content-intro img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  margin: 0;
+  display: block;
+}
+
+.home .box1 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  background-color: rgba(241, 236, 236, 0.485);
+}
+
+.home .intro-text {
+  position: absolute;
+  width: 900px;
+  height: auto;
+  margin: 0;
+  overflow: hidden;
+  top: 20%;
+  left: 10%;
+}
+
+.home .intro-text h1 {
+  font-size: var(--size-section);
+  margin: 0;
+  color: black;
+}
+
+.home .intro-text p {
+  width: 80%;
+  font-size: var(--size-lead);
+  color: black;
+  margin: 0;
+  margin-top: 10px;
+}

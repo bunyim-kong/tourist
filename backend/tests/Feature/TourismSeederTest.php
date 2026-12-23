@@ -23,11 +23,21 @@ class TourismSeederTest extends TestCase
 
         $disk = Storage::fake('public');
         $this->seed(TourismSeeder::class);
+        $this->assertDatabaseCount('faqs', 5);
+        $this->assertDatabaseCount('partners', 6);
+        $this->assertDatabaseCount('site_contents', 96);
+        $this->assertDatabaseCount('hotel_images', 14);
+        $this->getJson('/api/content')->assertOk()->assertJsonCount(94, 'hotels')->assertJsonCount(4, 'hero_slides');
+        $this->app['db']->table('faqs')->delete();
+        $slide = HeroSlide::first();
+        $slide->update(['title_km' => 'Edited']);
         $hotel = Hotel::whereSlug('siem-reap-angkor-leap-hotel')->sole();
         $this->assertFalse($hotel->is_active);
         $this->assertSame('150.00', $hotel->rooms()->sole()->price_usd);
         $hotel->rooms()->update(['price_usd' => 29]);
         $this->seed(TourismSeeder::class);
+        $this->assertDatabaseCount('faqs', 0);
+        $this->assertSame('Edited', $slide->refresh()->title_km);
         $this->assertSame('29.00', $hotel->rooms()->sole()->price_usd);
 
         foreach (['provinces' => 24, 'places' => 147, 'hotels' => 117, 'rooms' => 117, 'hero_slides' => 4] as $table => $count) {

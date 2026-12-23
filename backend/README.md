@@ -1,6 +1,6 @@
 # LMLP Tourism API
 
-The first setup step provides Laravel 13, Sanctum cookie authentication infrastructure, the tourism schema and the administrator seeder. Registration, login and booking actions are scheduled for later steps.
+Laravel 13 serves the public tourism catalog and handles cookie sessions, bookings, contact messages and administrator changes. Payment is collected at the hotel.
 
 ## Local setup
 
@@ -11,7 +11,7 @@ Use PHP 8.3 or later with PDO MySQL, Composer and MySQL. Run commands from `back
 3. Create the MySQL database with `CREATE DATABASE IF NOT EXISTS lmlp CHARACTER SET utf8mb4;`. Set the database credentials in `.env`.
 4. Set `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `.env`. The first seed creates the administrator. Repeating the seed preserves the existing admin password and refuses to promote a customer.
 5. Run `php artisan migrate --seed` and, once per installation, `php artisan storage:link`.
-6. Run `php artisan serve`. Use `http://localhost:8000` for the API and `http://localhost:3000` for the frontend. Send credentials with requests and obtain the CSRF cookie from `/sanctum/csrf-cookie` before login.
+6. Run `PHP_INI_SCAN_DIR=":$PWD/dev" php artisan serve` on Linux to support 4 MB uploads. Use `http://localhost:8000` for the API and `http://localhost:3000` for the frontend. Send credentials with requests and obtain the CSRF cookie from `/sanctum/csrf-cookie` before login.
 
 ## Tests
 
@@ -19,7 +19,9 @@ Run `php artisan test` with PDO SQLite installed. Tests use an in-memory databas
 
 ## Importing tourism content
 
-After the admin migration and seed, run `php artisan db:seed --class=TourismSeeder` with the original site in `../legacy/`. This separate import reads the snapshots under `database/seeders/data/` and copies referenced images to `storage/app/public/legacy/`. Existing slugs, slide images and room edits are preserved. Run on a fresh database to reproduce the initial dataset. The ordinary admin seed has no dependency on legacy files.
+With the original site in `../legacy/`, `php artisan migrate --seed` imports the catalog, sample rooms, gallery photos, homepage sections, FAQs, partners and site text. If the database was already migrated, run `php artisan db:seed`. To import content without changing the admin account, run `php artisan db:seed --class=TourismSeeder`.
+
+Seed snapshots live in `database/seeders/data/`. The importer copies images to `storage/app/public/legacy/` and records each successful import in `seed_history` to preserve later edits and deletions. Back up public storage alongside MySQL. The app reads current content through the API.
 
 ### Review before accepting bookings
 

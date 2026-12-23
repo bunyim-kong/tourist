@@ -1,0 +1,7 @@
+node_modules
+.next
+
+.env*
+!.env.example
+# Unused copies bundled with the starter archive
+/public/images/

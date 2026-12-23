@@ -2,10 +2,14 @@
 
 namespace Database\Seeders;
 
+use App\Models\Faq;
 use App\Models\HeroSlide;
 use App\Models\Hotel;
+use App\Models\HotelImage;
+use App\Models\Partner;
 use App\Models\Place;
 use App\Models\Province;
+use App\Models\SiteContent;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
@@ -14,6 +18,38 @@ use RuntimeException;
 class TourismSeeder extends Seeder
 {
     public function run(): void
+    {
+        DB::transaction(function () {
+            if (DB::table('seed_history')->insertOrIgnore(['source' => 'tourism-v1'])) {
+                $this->catalog();
+            }
+            if (DB::table('seed_history')->insertOrIgnore(['source' => 'site-v1'])) {
+                $this->site();
+            }
+        });
+    }
+
+    private function site(): void
+    {
+        foreach ($this->load('faqs') as $row) {
+            Faq::firstOrCreate(['question_km' => $row['question_km']], $row);
+        }
+        foreach ($this->load('partners') as $row) {
+            Partner::firstOrCreate(['name' => $row['name']], $row);
+        }
+        foreach ($this->load('site') as $row) {
+            SiteContent::firstOrCreate(['key' => $row['key']], $row);
+        }
+        foreach ($this->load('gallery') as $row) {
+            $hotel = Hotel::whereSlug($row['hotel'])->first();
+            if (! $hotel) {
+                continue;
+            }
+            HotelImage::firstOrCreate(['hotel_id' => $hotel->id, 'path' => $row['path']], ['sort_order' => $row['sort_order']]);
+        }
+    }
+
+    private function catalog(): void
     {
         $provinces = $this->load('provinces');
         $places = $this->load('places');
@@ -64,9 +100,18 @@ class TourismSeeder extends Seeder
         $disk = Storage::disk('public');
 
         foreach ($rows as $index => $row) {
-            $file = $row['image'];
+            $key = match ($name) {
+                'gallery' => 'path','site' => 'value_km',default => 'image'
+            };
+            if (! isset($row[$key])) {
+                continue;
+            }
+            if ($name === 'site' && ! str_starts_with($row[$key], 'legacy/')) {
+                continue;
+            }
+            $file = $name === 'site' ? substr($row[$key], 7) : $row[$key];
             $destination = 'legacy/'.$file;
-            $rows[$index]['image'] = $destination;
+            $rows[$index][$key] = $destination;
             if ($disk->exists($destination)) {
                 continue;
             }

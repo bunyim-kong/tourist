@@ -1,0 +1,163 @@
+.plan-page .container {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  margin: auto;
+  margin-top: 140px;
+  padding: 20px 16px;
+  border-radius: 15px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.plan-page .container h1 {
+  font-size: var(--size-section);
+  text-align: center;
+}
+
+.plan-page .liner {
+  width: 50%;
+  height: 5px;
+  background-color: rgb(175, 201, 47);
+  margin-bottom: 40px;
+}
+
+.plan-page .content-plan {
+  width: 99%;
+  height: 150px;
+  overflow: hidden;
+  background-color: rgb(227, 224, 224);
+  border-radius: 13px;
+  padding: 20px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.plan-page .items-content {
+  width: 10%;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.plan-page .icon {
+  width: 90%;
+  height: 70%;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.plan-page .icon img {
+  width: 50%;
+  height: 50%;
+  margin-top: 8px;
+  object-fit: cover;
+}
+
+.plan-page .title {
+  width: 100%;
+  height: 30%;
+  text-align: center;
+}
+
+.plan-page .title p {
+  font-size: var(--size-control);
+  margin: 0;
+  margin-top: 14px;
+  font-weight: bold;
+}
+
+.plan-page .infor-items {
+  width: 99%;
+  height: auto;
+  overflow: hidden;
+  margin-top: 50px;
+}
+
+.plan-page .items {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  margin: 0;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.plan-page .items-title {
+  width: 20%;
+  background-color: black;
+  border-radius: 15px 15px 0px 0px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.plan-page .items-title a {
+  text-decoration: none;
+  color: white;
+  font-size: var(--size-card);
+  padding: 16px 35px;
+}
+
+.plan-page .information {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-top: 3.5px solid black;
+}
+
+.plan-page .information ul li {
+  font-size: var(--size-body);
+}
+.plan-page .container {
+  padding-inline: 16px;
+}
+.plan-page .content-plan {
+  height: auto;
+  flex-wrap: wrap;
+}
+.plan-page .items-content {
+  height: 150px;
+}
+.plan-page .icon {
+  aspect-ratio: 1;
+  max-width: 105px;
+}
+.plan-page .items-title {
+  width: fit-content;
+  min-width: 20%;
+  max-width: 100%;
+}
+@media (max-width: 1150px) {
+  .plan-page .items-content {
+    width: 20%;
+  }
+}
+@media (max-width: 650px) {
+  .plan-page .container {
+    margin-top: 90px;
+  }
+  .plan-page .items-content {
+    width: 40%;
+  }
+  .plan-page .title p {
+    font-size: var(--size-control);
+  }
+  .plan-page .information ul {
+    padding-left: 22px;
+  }
+  .plan-page .items-title a {
+    font-size: var(--size-card);
+    padding: 12px;
+  }
+}

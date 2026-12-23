@@ -1,0 +1,46 @@
+.home .partner {
+  width: 100%;
+  height: 120px;
+  background-color: rgb(255, 255, 255);
+  margin: 0;
+  padding: 0px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.home .ads {
+  width: 13%;
+  height: 100%;
+  float: left;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home .extra {
+  margin: 0;
+}
+
+.home .ads img {
+  width: 90%;
+}
+
+.home .extra-1 img {
+  width: 50%;
+}
+
+.home .extra-2 img {
+  width: 40%;
+}
+
+.home .ads img {
+  transition: transform 260ms ease;
+}
+@media (hover: hover) {
+  .home .ads img:hover {
+    transform: scale(1.08);
+  }
+}

@@ -1,0 +1,72 @@
+[
+    {
+        "hotel": "siem-reap-angkor-leap-hotel",
+        "path": "AL 6.jpg",
+        "sort_order": 1
+    },
+    {
+        "hotel": "siem-reap-angkor-leap-hotel",
+        "path": "AL 2.jpg",
+        "sort_order": 2
+    },
+    {
+        "hotel": "siem-reap-angkor-leap-hotel",
+        "path": "AL 3.jpg",
+        "sort_order": 3
+    },
+    {
+        "hotel": "siem-reap-angkor-leap-hotel",
+        "path": "AL 4.jpg",
+        "sort_order": 4
+    },
+    {
+        "hotel": "siem-reap-angkor-leap-hotel",
+        "path": "AL 5.jpg",
+        "sort_order": 5
+    },
+    {
+        "hotel": "siem-reap-angkor-leap-hotel",
+        "path": "AL 8.jpg",
+        "sort_order": 6
+    },
+    {
+        "hotel": "phnom-penh-g-mekong-hotel",
+        "path": "mekong palace.jpg",
+        "sort_order": 1
+    },
+    {
+        "hotel": "phnom-penh-g-mekong-hotel",
+        "path": "mekong2.jpg",
+        "sort_order": 2
+    },
+    {
+        "hotel": "phnom-penh-g-mekong-hotel",
+        "path": "g-mekong-hotel (1).png",
+        "sort_order": 3
+    },
+    {
+        "hotel": "phnom-penh-g-mekong-hotel",
+        "path": "mekong3.jpg",
+        "sort_order": 4
+    },
+    {
+        "hotel": "phnom-penh-g-mekong-hotel",
+        "path": "mekong4.jpg",
+        "sort_order": 5
+    },
+    {
+        "hotel": "phnom-penh-g-mekong-hotel",
+        "path": "mekong5.jpg",
+        "sort_order": 6
+    },
+    {
+        "hotel": "siem-reap-mekong-angkor-palace",
+        "path": "mekong palace.jpg",
+        "sort_order": 1
+    },
+    {
+        "hotel": "kandal-eco-garden-residence",
+        "path": "eco.jpg",
+        "sort_order": 1
+    }
+]

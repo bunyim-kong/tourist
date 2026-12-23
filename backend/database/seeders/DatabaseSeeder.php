@@ -10,6 +10,14 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
+        $this->admin();
+        if (is_file(base_path('../legacy/index.html'))) {
+            $this->call(TourismSeeder::class);
+        }
+    }
+
+    private function admin(): void
+    {
         $email = config('admin.email');
         $password = config('admin.password');
 

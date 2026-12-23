@@ -1,0 +1,90 @@
+.place-page .container {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  background-color: rgb(230, 228, 228);
+  margin: auto;
+  font-size: var(--size-body);
+}
+
+.place-page .container h1 {
+  font-size: var(--size-section);
+  color: black;
+  margin-top: 100px;
+  margin-bottom: 5px;
+}
+
+.place-page .container a {
+  text-decoration: none;
+  font-size: var(--size-body);
+  color: black;
+}
+
+.place-page .content-image {
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+  border-radius: 15px;
+  background-color: white;
+  margin-top: 20px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.place-page .content-image img {
+  filter: brightness(65%);
+  transition: all 0.3s ease-in-out;
+  transform: scale(1);
+}
+
+.place-page .content-image img:hover {
+  filter: brightness(90%);
+  transform: scale(1.05);
+  cursor: pointer;
+}
+.place-page .about-place {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.place-page .about-place h1 {
+  font-size: var(--size-section);
+  color: black;
+  margin: 0;
+}
+
+.place-page .about-place p {
+  font-size: var(--size-body);
+  color: rgb(66, 54, 54);
+}
+
+.place-page .about-place ol {
+  margin: 0;
+}
+
+.place-page .about-place ol li {
+  font-size: var(--size-body);
+  color: rgb(66, 54, 54);
+}
+.place-page .content-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+@media (max-width: 680px) {
+  .place-page .container > h1 {
+    font-size: var(--size-section);
+  }
+  .place-page .content-image {
+    height: 275px;
+  }
+  .place-page .about-place h1 {
+    font-size: var(--size-section);
+  }
+  .place-page .about-place p {
+    font-size: var(--size-body);
+  }
+}

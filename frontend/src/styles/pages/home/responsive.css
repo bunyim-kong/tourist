@@ -1,0 +1,233 @@
+.home .content-intro {
+  display: grid;
+}
+.home .content-intro > img,
+.home .content-intro > .container {
+  grid-area: 1/1;
+  min-height: 0;
+  min-width: 0;
+}
+.home .content-intro > .container {
+  position: relative;
+  padding-block: 7%;
+}
+.home .content-intro > img {
+  align-self: stretch;
+  object-fit: cover;
+}
+.home .intro-text {
+  position: relative;
+  top: auto;
+  left: 0;
+  margin-left: 8%;
+  width: min(900px, 92%);
+}
+.home .partner {
+  padding: 0;
+  height: auto;
+}
+.home .partner > .container {
+  display: flex;
+  align-items: center;
+  min-height: 120px;
+  flex-wrap: wrap;
+}
+.home .ads {
+  height: 120px;
+}
+.home .ads img {
+  max-height: 100%;
+  object-fit: contain;
+}
+.home
+  :is(
+    .popular-items,
+    .recommend-top,
+    .discount-items,
+    .plan-top-items,
+    .plan-bottum-items,
+    .recommend-bottum,
+    .rating-contents
+  ) {
+  display: grid;
+  grid-template-columns: repeat(var(--columns, 3), minmax(0, 1fr));
+  height: auto;
+  align-items: stretch;
+}
+.home
+  :is(
+    .plan-top-items,
+    .plan-bottum-items,
+    .recommend-bottum,
+    .rating-contents
+  ) {
+  --columns: 4;
+}
+.home
+  :is(
+    .popular-items,
+    .recommend-top,
+    .discount-items,
+    .plan-top-items,
+    .plan-bottum-items,
+    .recommend-bottum,
+    .rating-contents
+  )
+  > * {
+  width: 100%;
+  min-width: 0;
+}
+.home .popular-more .more {
+  background: #efefef;
+  color: black;
+}
+.home .plan-item {
+  min-height: 330px;
+  height: auto;
+}
+.home .plan-head {
+  height: 58px;
+}
+.home .plan-text p,
+.home .item-text p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  overflow: hidden;
+}
+.home .plan-text p {
+  -webkit-line-clamp: 6;
+}
+.home .answer-items {
+  display: grid;
+  grid-template-rows: 0fr;
+  height: auto;
+  transition:
+    grid-template-rows 0.4s ease,
+    padding 0.3s ease;
+}
+.home .answer-items > div {
+  overflow: hidden;
+}
+.home .answer-items.expanded {
+  grid-template-rows: 1fr;
+  padding: 15px 0;
+}
+.home .question {
+  cursor: pointer;
+}
+.home .items-discounts {
+  height: 550px;
+}
+.home .txt2 p {
+  margin: 6px 0;
+}
+.home .txt1-1 {
+  width: 100%;
+}
+.home .like-box {
+  font-size: 21px;
+}
+.home .rating-items .icon-svg {
+  color: #61c32c;
+}
+@media (max-width: 1050px) {
+  .home
+    :is(
+      .popular-items,
+      .recommend-top,
+      .discount-items,
+      .plan-top-items,
+      .plan-bottum-items,
+      .recommend-bottum,
+      .rating-contents
+    ) {
+    --columns: 2;
+  }
+  .home .question-items {
+    width: 90%;
+  }
+  .home .intro-text {
+    margin: 0;
+    width: 100%;
+  }
+  .home .intro-text p {
+    width: 100%;
+    font-size: var(--size-lead);
+  }
+  .home .intro-text h1 {
+    font-size: var(--size-section);
+  }
+}
+@media (max-width: 680px) {
+  .home
+    :is(
+      .popular-items,
+      .recommend-top,
+      .discount-items,
+      .plan-top-items,
+      .plan-bottum-items,
+      .recommend-bottum
+    ) {
+    --columns: 1;
+  }
+  .home .ads {
+    width: 33%;
+    height: 80px;
+  }
+  .home .question-items {
+    width: 100%;
+  }
+
+  .home .rating-items span {
+    font-size: var(--size-meta);
+  }
+  .home .rating-items .icon-svg {
+    font-size: 34px;
+  }
+  .home .plan-item {
+    min-height: 0;
+  }
+  .home .intro-text p {
+    font-size: var(--size-lead);
+  }
+  .home .intro-text h1,
+  .home
+    :is(.popular-title, .recommend-title, .plan-title, .discount-title, #asking)
+    h1 {
+    font-size: var(--size-section);
+  }
+  .home .txt3-1 p {
+    font-size: var(--size-control);
+  }
+}
+.home .txt2 p {
+  font-size: var(--size-meta);
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+.home .thumnail-item .text {
+  right: 6%;
+}
+.home .thumnail-item .text h1 {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+@media (max-width: 680px) {
+  .home .rating-contents {
+    gap: 12px;
+  }
+  .home .plan-head {
+    height: auto;
+    display: flex;
+    align-items: center;
+  }
+  .home .plan-head .title h1 {
+    font-size: var(--size-card);
+    margin-block: 4px;
+  }
+}

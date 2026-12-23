@@ -1,0 +1,258 @@
+.hotel-page .container {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  margin: auto;
+  margin-top: 70px;
+  box-sizing: border-box;
+}
+
+.hotel-page .container h1 {
+  font-size: var(--size-section);
+  color: black;
+  margin-bottom: 5px;
+}
+
+.hotel-page .container a {
+  text-decoration: none;
+  font-size: var(--size-body);
+  color: black;
+}
+
+.hotel-page .content {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  margin-top: 20px;
+  box-sizing: border-box;
+}
+
+.hotel-page .infor-border {
+  width: 31%;
+  height: 100%;
+  overflow: hidden;
+  float: left;
+  border-radius: 15px;
+  border: 1px solid gray;
+  padding: 0px 6px;
+}
+
+.hotel-page .infor {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.hotel-page .infor h1 {
+  margin: 0;
+  margin-top: 15px;
+  font-size: var(--size-card);
+}
+
+.hotel-page .infor p {
+  margin: 0;
+  font-size: var(--size-body);
+}
+
+.hotel-page .map {
+  width: 100%;
+  height: 355px;
+  overflow: hidden;
+
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.hotel-page .map iframe {
+  border-radius: 10px;
+}
+
+.hotel-page .image {
+  width: 67%;
+  height: auto;
+  overflow: hidden;
+  float: right;
+  position: relative;
+}
+
+.hotel-page .image h1 {
+  margin: 0;
+  margin-top: 15px;
+  font-size: var(--size-card);
+}
+
+.hotel-page .image p {
+  margin: 0;
+  font-size: var(--size-body);
+}
+
+.hotel-page .image a {
+  margin: 0;
+  font-size: var(--size-body);
+  color: rgb(122, 168, 105);
+}
+
+.hotel-page .content-image {
+  width: 100%;
+  height: 550px;
+  overflow: hidden;
+  margin-top: 20px;
+  box-sizing: border-box;
+}
+
+.hotel-page .image-top {
+  width: 100%;
+  height: 57%;
+  overflow: hidden;
+}
+
+.hotel-page .left-side {
+  width: 35.5%;
+  height: 100%;
+  overflow: hidden;
+  float: left;
+  box-sizing: border-box;
+}
+
+.hotel-page .left-side-top {
+  width: 100%;
+  height: 48%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.hotel-page .left-side-top img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+  filter: brightness(80%);
+}
+
+.hotel-page .left-side-top img:hover {
+  transform: scale(1.1);
+}
+
+.hotel-page .left-side-buttom {
+  width: 100%;
+  height: 49%;
+  overflow: hidden;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.hotel-page .left-side-buttom img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+  filter: brightness(80%);
+}
+
+.hotel-page .left-side-buttom img:hover {
+  transform: scale(1.1);
+}
+
+.hotel-page .right-side {
+  width: 63%;
+  height: 100%;
+  overflow: hidden;
+  float: right;
+  border-radius: 15px;
+}
+
+.hotel-page .right-side img {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: all 0.5s ease;
+  filter: brightness(80%);
+}
+
+.hotel-page .right-side img:hover {
+  transform: scale(1.1);
+}
+
+.hotel-page .image-buttom {
+  width: 100%;
+  height: 37%;
+  overflow: hidden;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.hotel-page .img-box {
+  width: 32.5%;
+  height: 100%;
+  overflow: hidden;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.hotel-page .img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.5s ease;
+  filter: brightness(80%);
+}
+
+.hotel-page .img-box img:hover {
+  transform: scale(1.1);
+}
+.hotel-page .container {
+  margin-top: 96px;
+}
+.hotel-page .container > h1 {
+  margin-top: 12px;
+}
+.hotel-page .infor-border {
+  box-sizing: border-box;
+  padding: 0 12px 20px;
+}
+.hotel-page .content-image {
+  height: auto;
+}
+.hotel-page .image-top {
+  height: 314px;
+}
+.hotel-page .right-side:only-child,
+.hotel-page .left-side-top:only-child {
+  width: 100%;
+  height: 100%;
+}
+.hotel-page .image-buttom {
+  height: auto;
+  flex-wrap: wrap;
+  justify-content: start;
+}
+.hotel-page .img-box {
+  width: calc((100% - 20px) / 3);
+  height: 200px;
+}
+.hotel-page .panel a.action {
+  color: white;
+}
+@media (max-width: 760px) {
+  .hotel-page .infor-border,
+  .hotel-page .image {
+    width: 100%;
+    float: none;
+  }
+  .hotel-page .container > h1 {
+    font-size: var(--size-section);
+  }
+  .hotel-page .image-top {
+    height: 230px;
+  }
+  .hotel-page .img-box {
+    height: 105px;
+  }
+}

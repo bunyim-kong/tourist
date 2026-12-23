@@ -1,0 +1,274 @@
+.head {
+  width: 100%;
+  height: 92px;
+  overflow: visible;
+  background-color: rgb(48, 58, 64);
+  margin: auto;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+}
+
+.head .navbar {
+  height: 92px;
+  overflow: visible;
+  background-color: rgb(48, 58, 64);
+  box-sizing: border-box;
+  margin: auto;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  position: relative;
+  justify-content: space-between;
+  z-index: 9999;
+}
+
+.head .logo {
+  width: 25%;
+  overflow: hidden;
+}
+
+.head .logo img {
+  width: 60%;
+  object-fit: cover;
+  float: left;
+}
+
+.head .menu {
+  width: 75%;
+  height: auto;
+  display: flex;
+  text-align: center;
+  justify-content: right;
+  align-items: center;
+  position: relative;
+}
+
+.head .menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.head .menu ul li {
+  position: relative;
+  float: left;
+}
+
+.head .menu > ul > li > :is(a, button) {
+  text-decoration: none;
+  display: block;
+  color: rgb(147, 166, 53);
+  padding: 15px;
+  font-size: var(--size-nav);
+}
+
+.head .menu > ul > li > :is(a, button):hover {
+  color: rgb(255, 255, 255);
+}
+
+.head .dropdown-content {
+  position: absolute;
+  top: 95%;
+  left: -200%;
+  background-color: white;
+  min-width: 550px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  transition:
+    opacity var(--ease-ui),
+    translate var(--ease-ui),
+    visibility var(--ease-ui);
+  translate: 0 -5px;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (hover: hover) and (min-width: 1200px) {
+  .head .menu ul li.dropdown:hover .dropdown-content {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    translate: 0 0;
+    pointer-events: auto;
+  }
+}
+
+.head .province-list {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 8px 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  font-size: var(--size-small);
+  text-align: center;
+}
+
+.head .province-list li {
+  white-space: normal;
+  border-radius: 3px;
+}
+
+.head .province-list li a {
+  display: block;
+  text-decoration: none;
+  text-align: left;
+  color: black;
+  padding: 6px 8px;
+  border-radius: 3px;
+}
+
+.head .province-list li a:hover {
+  color: #9a5700;
+  background-color: #fff4df;
+}
+.head .menu {
+  position: static;
+}
+.head .menu ul li.dropdown {
+  position: static;
+}
+.head .dropdown-content {
+  left: 50%;
+  top: calc(50% + 26px);
+  transform: translateX(-50%);
+  width: calc(100% - 64px);
+  box-sizing: border-box;
+  max-height: 70vh;
+  overflow: auto;
+}
+.head .menu ul li.dropdown button[aria-expanded="true"] + .dropdown-content {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+  translate: 0 0;
+  pointer-events: auto;
+}
+.head .province-list {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+.head .utilities {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.head button,
+.head .utilities summary {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: rgb(147, 166, 53);
+  font-size: var(--size-nav);
+  list-style: none;
+}
+.head .utilities details div {
+  position: absolute;
+  right: 16px;
+  top: 80%;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px #0003;
+  padding: 15px;
+  text-align: left;
+}
+.head .utilities details :is(a, button) {
+  display: block;
+  padding: 6px 8px;
+  color: black;
+}
+.head .utilities details :is(a, button):hover {
+  color: #9a5700;
+  background-color: #fff4df;
+}
+.head .utilities > button:hover,
+.head .hamburger:hover {
+  color: white;
+}
+.head .hamburger {
+  display: none;
+}
+.head .logo {
+  flex-shrink: 1;
+}
+.head .menu {
+  flex-shrink: 0;
+}
+@media (max-width: 1199px) {
+  .head,
+  .head .navbar {
+    height: 72px;
+  }
+  .head .logo {
+    width: 45%;
+  }
+  .head .logo img {
+    width: 145px;
+    max-width: 100%;
+  }
+  .head .hamburger {
+    display: block;
+    margin-left: auto;
+    margin-right: 16px;
+  }
+  .head .menu {
+    display: none;
+  }
+  .head .menu.open {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 80svh;
+    overflow: auto;
+    background: rgb(48, 58, 64);
+  }
+  .head .menu ul li {
+    float: none;
+  }
+  .head .menu > ul > li > :is(a, button) {
+    padding: 7px 15px;
+  }
+  .head .dropdown-content {
+    display: none;
+    position: static;
+    width: calc(100% - 32px);
+    margin-inline: auto;
+    min-width: 0;
+    max-width: 100%;
+    transform: none;
+    max-height: none;
+  }
+  .head .province-list {
+    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+    gap: 8px;
+  }
+  .head .province-list li {
+    white-space: normal;
+  }
+}
+.head .menu li > button {
+  margin: auto;
+  line-height: inherit;
+}
+.head .utilities {
+  margin-left: 12px;
+}
+.head .menu > ul {
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 1199px) {
+  .head .menu > ul {
+    display: block;
+  }
+}
+@media (min-width: 1200px) {
+  .head .menu > ul > li {
+    white-space: nowrap;
+  }
+}

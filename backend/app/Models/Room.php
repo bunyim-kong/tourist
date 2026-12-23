@@ -14,6 +14,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
     'price_usd',
     'quantity',
     'max_guests',
+    'is_active',
 ])]
 class Room extends Model
 {
@@ -21,6 +22,7 @@ class Room extends Model
     {
         return [
             'price_usd' => 'decimal:2',
+            'is_active' => 'boolean',
         ];
     }
 

@@ -1,0 +1,80 @@
+.home #asking {
+  width: 100%;
+  margin: auto;
+  background-color: rgb(230, 228, 228);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.home #asking h1 {
+  font-size: var(--size-section);
+  margin-bottom: 40px;
+}
+
+.home .question-items {
+  width: 65%;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.home .question {
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s;
+}
+
+.home .question:hover {
+  background-color: #d1cfcf;
+}
+
+.home .question h4 {
+  margin: 0;
+  font-size: var(--size-card);
+}
+
+.home .question-toggle {
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  background: none;
+  transition: transform 0.3s ease;
+}
+
+.home .question-toggle.rotate {
+  transform: rotate(45deg);
+}
+
+.home .answer-items {
+  width: 100%;
+  height: 0;
+  overflow: hidden;
+  text-align: left;
+  transition:
+    height 0.4s ease,
+    padding 0.3s ease;
+}
+
+.home .answer {
+  font-size: var(--size-body);
+  padding: 10px 0;
+}
+
+.home .answer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home .answer p,
+.home .answer ul {
+  margin: 0;
+  padding-left: 15px;
+}
