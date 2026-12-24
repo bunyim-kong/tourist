@@ -1,274 +1,201 @@
 .head {
-  width: 100%;
-  height: 92px;
-  overflow: visible;
-  background-color: rgb(48, 58, 64);
-  margin: auto;
+  --nav-bg: #2e3e45;
+  --nav-accent: #f7941d;
   position: fixed;
-  top: 0;
-  left: 0;
+  inset: 0 0 auto;
   z-index: 9999;
+  background: var(--nav-bg);
+  color: #e5e4e2;
 }
 
 .head .navbar {
-  height: 92px;
-  overflow: visible;
-  background-color: rgb(48, 58, 64);
-  box-sizing: border-box;
-  margin: auto;
-  display: flex;
-  text-align: center;
-  align-items: center;
   position: relative;
-  justify-content: space-between;
-  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 72px;
+  font-size: var(--size-nav);
+  white-space: nowrap;
 }
 
 .head .logo {
-  width: 25%;
-  overflow: hidden;
+  margin-right: auto;
+  min-width: 0;
 }
 
 .head .logo img {
-  width: 60%;
-  object-fit: cover;
-  float: left;
+  display: block;
+  width: 164px;
+  max-width: 100%;
+  max-height: 68px;
+  object-fit: contain;
 }
 
-.head .menu {
-  width: 75%;
-  height: auto;
-  display: flex;
-  text-align: center;
-  justify-content: right;
-  align-items: center;
-  position: relative;
+.head button {
+  color: inherit;
+  font-size: inherit;
+  padding: 0;
+  border: 0;
+  background: transparent;
 }
 
-.head .menu ul {
+.head ul {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.head .menu ul li {
-  position: relative;
-  float: left;
+.head .menu,
+.head .menu > ul,
+.head .menu > ul > li > :is(a, button),
+.head .language {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.head .menu,
+.head .menu > ul {
+  gap: clamp(16px, 1.75vw, 28px);
 }
 
 .head .menu > ul > li > :is(a, button) {
-  text-decoration: none;
-  display: block;
-  color: rgb(147, 166, 53);
-  padding: 15px;
-  font-size: var(--size-nav);
+  min-height: 44px;
 }
 
-.head .menu > ul > li > :is(a, button):hover {
-  color: rgb(255, 255, 255);
+.head :is(a, button):hover,
+.head :is(a[aria-current], .active) {
+  color: var(--nav-accent);
+}
+
+.head :is(a[aria-current], .active) {
+  box-shadow: inset 0 -2px var(--nav-accent);
+}
+
+.head .language {
+  font-family: var(--body-font);
+  font-size: var(--size-small);
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding-inline: 12px;
+  min-height: 38px;
+}
+
+.head .language .icon-svg {
+  font-size: 18px;
+}
+
+.head .utilities summary {
+  width: 40px;
+  height: 40px;
+  font-size: 22px;
+  cursor: pointer;
+  list-style: none;
+  border-radius: 50%;
+  color: var(--nav-bg);
+  background: var(--nav-accent);
+}
+
+.head summary::-webkit-details-marker {
+  display: none;
+}
+
+.head .utilities summary:hover,
+.head .utilities details[open] summary {
+  background: #ffad49;
+}
+
+.head :focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+.head .dropdown-content,
+.head .utilities details div {
+  position: absolute;
+  top: calc(50% + 22px);
+  right: 16px;
+  background: var(--nav-bg);
+  box-shadow: 0 10px 24px #0003;
+  border-radius: 12px;
+  padding: 12px;
+  max-height: calc(100dvh - 104px);
+  overflow: auto;
+  font-size: var(--size-small);
 }
 
 .head .dropdown-content {
-  position: absolute;
-  top: 95%;
-  left: -200%;
-  background-color: white;
-  min-width: 550px;
-  padding: 15px;
-  border-radius: 10px;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-  transition:
-    opacity var(--ease-ui),
-    translate var(--ease-ui),
-    visibility var(--ease-ui);
-  translate: 0 -5px;
-  pointer-events: none;
-  opacity: 0;
-  visibility: hidden;
+  left: 16px;
+  display: none;
 }
 
-@media (hover: hover) and (min-width: 1200px) {
-  .head .menu ul li.dropdown:hover .dropdown-content {
-    display: block;
-    opacity: 1;
-    visibility: visible;
-    translate: 0 0;
-    pointer-events: auto;
-  }
+.head .dropdown button[aria-expanded="true"] + .dropdown-content {
+  display: block;
 }
 
 .head .province-list {
   display: grid;
-  grid-template-columns: repeat(8, 1fr);
-  gap: 8px 12px;
-  padding: 0;
-  margin: 0;
-  list-style: none;
-  font-size: var(--size-small);
-  text-align: center;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 6px;
 }
 
-.head .province-list li {
-  white-space: normal;
-  border-radius: 3px;
-}
-
-.head .province-list li a {
-  display: block;
-  text-decoration: none;
-  text-align: left;
-  color: black;
-  padding: 6px 8px;
-  border-radius: 3px;
-}
-
-.head .province-list li a:hover {
-  color: #9a5700;
-  background-color: #fff4df;
-}
-.head .menu {
-  position: static;
-}
-.head .menu ul li.dropdown {
-  position: static;
-}
-.head .dropdown-content {
-  left: 50%;
-  top: calc(50% + 26px);
-  transform: translateX(-50%);
-  width: calc(100% - 64px);
-  box-sizing: border-box;
-  max-height: 70vh;
-  overflow: auto;
-}
-.head .menu ul li.dropdown button[aria-expanded="true"] + .dropdown-content {
-  display: block;
-  opacity: 1;
-  visibility: visible;
-  translate: 0 0;
-  pointer-events: auto;
-}
-.head .province-list {
-  grid-template-columns: repeat(8, minmax(0, 1fr));
-}
-.head .utilities {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.head button,
-.head .utilities summary {
-  background: none;
-  border: 0;
-  padding: 0;
-  color: rgb(147, 166, 53);
-  font-size: var(--size-nav);
-  list-style: none;
-}
-.head .utilities details div {
-  position: absolute;
-  right: 16px;
-  top: 80%;
-  background: white;
-  border-radius: 10px;
-  box-shadow: 0 8px 16px #0003;
-  padding: 15px;
-  text-align: left;
-}
+.head .province-list a,
 .head .utilities details :is(a, button) {
   display: block;
-  padding: 6px 8px;
-  color: black;
+  padding: 8px 12px;
+  width: fit-content;
 }
-.head .utilities details :is(a, button):hover {
-  color: #9a5700;
-  background-color: #fff4df;
-}
-.head .utilities > button:hover,
-.head .hamburger:hover {
-  color: white;
-}
+
 .head .hamburger {
   display: none;
 }
-.head .logo {
-  flex-shrink: 1;
-}
-.head .menu {
-  flex-shrink: 0;
-}
-@media (max-width: 1199px) {
-  .head,
-  .head .navbar {
-    height: 72px;
-  }
-  .head .logo {
-    width: 45%;
-  }
+
+@media (max-width: 74rem) {
   .head .logo img {
     width: 145px;
-    max-width: 100%;
   }
+
   .head .hamburger {
-    display: block;
-    margin-left: auto;
-    margin-right: 16px;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    font-size: 26px;
   }
+
   .head .menu {
     display: none;
-  }
-  .head .menu.open {
-    display: block;
     position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    max-height: 80svh;
+    inset: 100% 0 auto;
+    max-height: calc(100dvh - 72px);
     overflow: auto;
-    background: rgb(48, 58, 64);
+    background: var(--nav-bg);
+    box-shadow: 0 10px 16px #0002;
   }
-  .head .menu ul li {
-    float: none;
-  }
-  .head .menu > ul > li > :is(a, button) {
-    padding: 7px 15px;
-  }
-  .head .dropdown-content {
-    display: none;
-    position: static;
-    width: calc(100% - 32px);
-    margin-inline: auto;
-    min-width: 0;
-    max-width: 100%;
-    transform: none;
-    max-height: none;
-  }
-  .head .province-list {
-    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
-    gap: 8px;
-  }
-  .head .province-list li {
-    white-space: normal;
-  }
-}
-.head .menu li > button {
-  margin: auto;
-  line-height: inherit;
-}
-.head .utilities {
-  margin-left: 12px;
-}
-.head .menu > ul {
-  display: flex;
-  align-items: center;
-}
-@media (max-width: 1199px) {
+
+  .head .menu.open,
   .head .menu > ul {
     display: block;
   }
-}
-@media (min-width: 1200px) {
-  .head .menu > ul > li {
-    white-space: nowrap;
+
+  .head .menu.open {
+    box-sizing: border-box;
+    padding: 4px 16px 20px;
+  }
+
+  .head .menu > ul > li > :is(a, button) {
+    width: fit-content;
+  }
+
+  .head .dropdown-content {
+    position: static;
+    box-shadow: none;
+    background: #0002;
+    max-height: none;
+    padding: 6px;
+  }
+
+  .head .language {
+    margin-top: 12px;
   }
 }

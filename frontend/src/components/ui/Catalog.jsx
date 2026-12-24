@@ -3,78 +3,85 @@ import Icon from "@/components/ui/Icon";
 import Link from "next/link";
 import { useState } from "react";
 import { useSite } from "@/i18n/LanguageProvider";
-import Cards, { rate } from "./Cards";
+import Cards from "./Cards";
+
+const categories = {
+  popular: "map",
+  places: "compass",
+  provinces: "pin",
+  hotels: "bed",
+};
+
+function revealActiveLink(link) {
+  const nav = link.parentElement;
+  const observer = new ResizeObserver(() => {
+    const active = link.getBoundingClientRect();
+    const bounds = nav.getBoundingClientRect();
+    if (active.left < bounds.left) nav.scrollLeft += active.left - bounds.left;
+    else if (active.right > bounds.right) nav.scrollLeft += active.right - bounds.right;
+  });
+  observer.observe(nav);
+  return () => observer.disconnect();
+}
+
 export default function Catalog({ kind }) {
-  const { t, data, field } = useSite();
-  const [province, choose] = useState(""),
-    [min, low] = useState(""),
-    [max, high] = useState("");
+  const { t, data } = useSite();
+  const [query, setQuery] = useState("");
   const type = kind === "popular" ? "places" : kind;
-  const items = data[type].filter(
-    (x) =>
-      (kind !== "popular" || x.is_popular) &&
-      (!province || x.province_id === Number(province)) &&
-      ((!min && !max) ||
-        x.rooms.some(
-          (r) =>
-            rate(x, r) >= Number(min) && (!max || rate(x, r) <= Number(max)),
-        )),
-  );
+  const searchLabel = t("search_" + type);
+  const term = query.trim().toLowerCase();
+  const items = data[type].filter((item) => {
+    if (kind === "popular" && !item.is_popular) return false;
+    if (!term) return true;
+    return [item.name_km, item.name_en].some((name) =>
+      name?.toLowerCase().includes(term),
+    );
+  });
+
   return (
     <main className="catalog">
       <div className="container">
         <h1>{t(kind)}</h1>
-        <div className="popular-links">
-          {Object.entries({
-            popular: "map",
-            places: "compass",
-            provinces: "pin",
-            hotels: "bed",
-          }).map(([k, icon]) => (
-            <Link key={k} href={"/" + k}>
-              <Icon name={icon} />
-              {t(k)}
-            </Link>
-          ))}
+        <div className="catalog-bar">
+          <nav className="popular-links" aria-label={t("categories")}>
+            {Object.entries(categories).map(([key, icon]) => (
+              <Link
+                key={key}
+                href={"/" + key}
+                aria-current={kind === key ? "page" : undefined}
+                ref={kind === key ? revealActiveLink : undefined}
+              >
+                <Icon name={icon} />
+                {t(key)}
+              </Link>
+            ))}
+          </nav>
+          <form
+            className="catalog-search"
+            role="search"
+            onSubmit={(event) => {
+              event.preventDefault();
+              event.currentTarget.elements.query.focus();
+            }}
+          >
+            <input
+              type="search"
+              name="query"
+              aria-label={searchLabel}
+              placeholder={searchLabel + "..."}
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+            />
+            <button type="submit" aria-label={t("search")}>
+              <Icon name="search" />
+            </button>
+          </form>
         </div>
-        {type !== "provinces" && (
-          <div className="filters">
-            <label>
-              {t("province_id")}
-              <select value={province} onChange={(e) => choose(e.target.value)}>
-                <option value="">{t("all")}</option>
-                {data.provinces.map((p) => (
-                  <option value={p.id} key={p.id}>
-                    {field(p)}
-                  </option>
-                ))}
-              </select>
-            </label>
-            {type === "hotels" && (
-              <>
-                <label>
-                  {t("min")}
-                  <input
-                    type="number"
-                    min="0"
-                    value={min}
-                    onChange={(e) => low(e.target.value)}
-                  />
-                </label>
-                <label>
-                  {t("max")}
-                  <input
-                    type="number"
-                    min="0"
-                    value={max}
-                    onChange={(e) => high(e.target.value)}
-                  />
-                </label>
-              </>
-            )}
-          </div>
+        {term && !items.length ? (
+          <p role="status">{t("noResults")}</p>
+        ) : (
+          <Cards type={type} items={items} />
         )}
-        <Cards type={type} items={items} />
       </div>
     </main>
   );

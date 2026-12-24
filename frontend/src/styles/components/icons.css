@@ -12,20 +12,10 @@
 }
 .head .utilities summary,
 .home .nextArrow button,
-.home .question-toggle,
-.home .score {
+.home .question-toggle {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-}
-.head .utilities summary {
-  width: 32px;
-  height: 36px;
-  font-size: 22px;
-}
-.head .utilities summary:hover,
-.head .utilities details[open] summary {
-  color: white;
 }
 .head .icon-down {
   font-size: 0.88em;
@@ -33,20 +23,11 @@
 .head button[aria-expanded="true"] .icon-down {
   transform: rotate(180deg);
 }
-@media (hover: hover) and (min-width: 1200px) {
-  .head .dropdown:hover .icon-down {
-    transform: rotate(180deg);
-  }
-}
-.home .score {
-  gap: 5px;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-}
-.home :is(.save, .save2, .recommend-items a, .items a) .icon-svg {
+.home :is(.recommend-items a, .items a) .icon-svg {
   font-size: 1.25rem;
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .home .content-recommend article:is(:hover, :focus-within) .icon-arrow,
   .home a:hover .icon-arrow,
   .home button:hover .icon-next {
     transform: translateX(3px);

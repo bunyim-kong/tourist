@@ -1,7 +1,8 @@
 "use client";
 import Icon from "@/components/ui/Icon";
 import Link from "next/link";
-import { useState } from "react";
+import { usePathname } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
 import { useSite } from "@/i18n/LanguageProvider";
 import { api, image } from "@/lib/api";
 
@@ -10,13 +11,41 @@ export default function Navbar() {
   const [provincesOpen, setProvincesOpen] = useState(false);
   const [open, setOpen] = useState(false),
     [error, setError] = useState("");
+  const pathname = usePathname();
+  const [hash, setHash] = useState("");
+  const hamburger = useRef(null);
+  const provinceButton = useRef(null);
+  const profile = useRef(null);
+
+  useEffect(() => {
+    const syncHash = () => setHash(window.location.hash);
+    syncHash();
+    window.addEventListener("hashchange", syncHash);
+    return () => window.removeEventListener("hashchange", syncHash);
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!open) return;
+    function escape(event) {
+      if (event.key !== "Escape") return;
+      setOpen(false);
+      setProvincesOpen(false);
+      hamburger.current.focus();
+    }
+    document.addEventListener("keydown", escape);
+    return () => document.removeEventListener("keydown", escape);
+  }, [open]);
+
+  function current(url) {
+    if (pathname === "/") return url === "/" + (hash || "#homepage");
+    return url === pathname || url === "/#content-" + pathname.slice(1);
+  }
+
   function close(e) {
     if (!e.target.closest("a")) return;
     setOpen(false);
     setProvincesOpen(false);
-    e.currentTarget
-      .querySelectorAll("details")
-      .forEach((el) => (el.open = false));
+    profile.current.open = false;
   }
   function blur(e) {
     if (!e.currentTarget.contains(e.relatedTarget))
@@ -24,7 +53,7 @@ export default function Navbar() {
   }
   return (
     <header className="head" onClick={close}>
-      <nav className="navbar container">
+      <nav className="navbar container" aria-label={t("menu")}>
         <div className="logo">
           <Link href="/">
             {site("logo") ? (
@@ -36,15 +65,27 @@ export default function Navbar() {
         </div>
         <button
           className="hamburger"
+          ref={hamburger}
+          aria-label={t("menu")}
+          aria-controls="main-menu"
           aria-expanded={open}
-          onClick={() => setOpen(!open)}
+          onClick={() => {
+            setOpen(!open);
+            setProvincesOpen(false);
+          }}
         >
-          {t("menu")} <Icon name="menu" />
+          <Icon name="menu" />
         </button>
-        <div className={"menu " + (open ? "open" : "")}>
+        <div id="main-menu" className={"menu " + (open ? "open" : "")}>
           <ul>
             <li>
-              <Link href="/#homepage">{t("home")}</Link>
+              <Link
+                href="/#homepage"
+                aria-current={current("/#homepage") ? "page" : undefined}
+                onNavigate={() => setHash("#homepage")}
+              >
+                {t("home")}
+              </Link>
             </li>
             <li
               className="dropdown"
@@ -54,17 +95,26 @@ export default function Navbar() {
               }}
               onKeyDown={(e) => {
                 if (e.key === "Escape") {
-                  e.currentTarget.querySelector("button").focus();
+                  provinceButton.current.focus();
                   setProvincesOpen(false);
                 }
               }}
-              onMouseLeave={() => setProvincesOpen(false)}
+              onPointerEnter={(event) => {
+                if (event.pointerType === "mouse" && !hamburger.current.offsetWidth)
+                  setProvincesOpen("hover");
+              }}
+              onPointerLeave={(event) => {
+                if (event.pointerType === "mouse" && !hamburger.current.offsetWidth)
+                  setProvincesOpen(false);
+              }}
             >
               <button
+                ref={provinceButton}
                 type="button"
-                aria-expanded={provincesOpen}
+                className={pathname.split("/")[1] === "provinces" ? "active" : undefined}
+                aria-expanded={Boolean(provincesOpen)}
                 aria-controls="province-options"
-                onClick={() => setProvincesOpen(!provincesOpen)}
+                onClick={() => setProvincesOpen(provincesOpen !== true)}
               >
                 {t("provinces")} <Icon name="down" />
               </button>
@@ -72,7 +122,12 @@ export default function Navbar() {
                 <ul className="province-list">
                   {data.provinces.map((p) => (
                     <li key={p.id}>
-                      <Link href={"/provinces/" + p.slug}>{field(p)}</Link>
+                      <Link
+                        href={"/provinces/" + p.slug}
+                        aria-current={pathname === "/provinces/" + p.slug ? "page" : undefined}
+                      >
+                        {field(p)}
+                      </Link>
                     </li>
                   ))}
                 </ul>
@@ -82,19 +137,43 @@ export default function Navbar() {
               popular: "/#content-popular",
               plan: "/#content-plan",
               discount: "/#content-discount",
-              contactNav: "/contact",
+              contact: "/contact",
               about: "/about",
             }).map(([k, url]) => (
               <li key={k}>
-                <Link href={url}>{t(k)}</Link>
+                <Link
+                  href={url}
+                  aria-current={current(url) ? "page" : undefined}
+                  onNavigate={() => setHash(url.startsWith("/#") ? url.slice(1) : "")}
+                >
+                  {t(k)}
+                </Link>
               </li>
             ))}
           </ul>
+          <button className="language" onClick={toggle} aria-label={t("switchLanguage")}>
+            <Icon name="globe" />
+            {lang === "km" ? "EN" : "ខ្មែរ"}
+          </button>
         </div>
         <div className="utilities">
-          <button onClick={toggle}>{lang === "km" ? "EN" : "ខ្មែរ"}</button>
-          <details onBlur={blur}>
-            <summary aria-label={t(user ? "mine" : "login")}>
+          <details
+            ref={profile}
+            onBlur={blur}
+            onToggle={(event) => {
+              if (event.currentTarget.open) {
+                setOpen(false);
+                setProvincesOpen(false);
+              }
+            }}
+            onKeyDown={(event) => {
+              if (event.key === "Escape") {
+                profile.current.open = false;
+                profile.current.querySelector("summary").focus();
+              }
+            }}
+          >
+            <summary aria-label={t("accountMenu")}>
               <Icon name="user" />
             </summary>
             <div>
@@ -105,7 +184,11 @@ export default function Navbar() {
                 ...(user ? ["bookings"] : ["login", "register"]),
                 ...(user?.role === "admin" ? ["admin"] : []),
               ].map((k) => (
-                <Link key={k} href={"/" + k}>
+                <Link
+                  key={k}
+                  href={"/" + k}
+                  aria-current={pathname === "/" + k ? "page" : undefined}
+                >
                   {t(k === "bookings" ? "mine" : k)}
                 </Link>
               ))}

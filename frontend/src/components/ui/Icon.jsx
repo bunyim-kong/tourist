@@ -1,5 +1,7 @@
 // A shared viewBox and stroke keep small symbols aligned across both scripts.
 const paths = {
+  search: "M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0ZM16 16l5 5",
+  globe: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2c-5 5-5 15 0 20 5-5 5-15 0-20Z",
   menu: "M3 5h18M3 12h18M3 19h18",
   user: "M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2",
   down: "m6 9 6 6 6-6",
@@ -13,7 +15,6 @@ const paths = {
   bed: "M2 5v15m20-6v6M2 17h20v-5a3 3 0 0 0-3-3h-8v5H2m7-4a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z",
   heart:
     "M12 21S2 14 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 6-10 13-10 13Z",
-  bookmark: "M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5Z",
   star: "m12 2 3.1 6.4 7 1-5.1 5 1.2 7L12 18l-6.2 3.4 1.2-7-5.1-5 7-1Z",
   phone:
     "M5 3h3l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z",

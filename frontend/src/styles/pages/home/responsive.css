@@ -15,13 +15,6 @@
   align-self: stretch;
   object-fit: cover;
 }
-.home .intro-text {
-  position: relative;
-  top: auto;
-  left: 0;
-  margin-left: 8%;
-  width: min(900px, 92%);
-}
 .home .partner {
   padding: 0;
   height: auto;
@@ -146,10 +139,6 @@
   }
   .home .question-items {
     width: 90%;
-  }
-  .home .intro-text {
-    margin: 0;
-    width: 100%;
   }
   .home .intro-text p {
     width: 100%;

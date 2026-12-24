@@ -13,14 +13,6 @@ function Recommended({ rows, bottom = false }) {
       {rows.map((row) => (
         <article key={row.id} className={bottom ? "items" : "recommend-items"}>
           <img loading="lazy" src={image(row.image)} alt="" />
-          <div className={"rate" + suffix}>
-            <span className="score">
-              <Icon name="star" /> {Number(row.rating).toFixed(1)}
-            </span>
-          </div>
-          <div className={"save" + suffix}>
-            <Icon name="bookmark" />
-          </div>
           <div className={"located" + suffix}>
             <h1>{field(row)}</h1>
             <p>

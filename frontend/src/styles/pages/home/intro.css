@@ -23,13 +23,7 @@
 }
 
 .home .intro-text {
-  position: absolute;
-  width: 900px;
-  height: auto;
-  margin: 0;
-  overflow: hidden;
-  top: 20%;
-  left: 10%;
+  max-width: 900px;
 }
 
 .home .intro-text h1 {
